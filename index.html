@@ -42,11 +42,11 @@ header a {
 }
 
 .hero {
-  padding:85px 8%;
-  text-align:center;
+  width: 100%;
+  min-height: 480px;
   background:
-    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.65)),
-    url('banner-vortex.webp.jpeg') center center / cover no-repeat;
+    url('banner-vortex.webp.jpeg')
+    center center / cover no-repeat;
 }
 
 .hero h1 {
@@ -58,11 +58,18 @@ header a {
 
 .hero h1 span { color:#ed2028; }
 
-.hero p {
-  color:#ccc;
-  font-size:18px;
-  max-width:650px;
-  margin:0 auto 30px;
+.hero {
+  width: 100%;
+  min-height: 480px;
+  background:
+    url('banner-vortex.webp.jpeg')
+    center center / cover no-repeat;
+}
+
+@media(max-width:600px) {
+  .hero {
+    min-height: 230px;
+  }
 }
 
 .btn {
