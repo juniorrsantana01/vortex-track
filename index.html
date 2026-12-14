@@ -60,10 +60,15 @@ header a {
 
 .hero {
   width: 100%;
-  min-height: 480px;
-  background:
-    url('banner-vortex.webp.jpeg')
-    center center / cover no-repeat;
+  padding: 0;
+  margin: 0;
+  background: #000;
+}
+
+.hero img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 @media(max-width:600px) {
@@ -175,6 +180,9 @@ footer {
 </header>
 
 <div class="hero">
+  <img src="banner-vortex.webp.jpeg"
+       alt="Vortex Track - Rastreamento Veicular">
+</div>
 
 </div>
 
